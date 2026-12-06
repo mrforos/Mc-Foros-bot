@@ -1,12 +1,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "ForosMc",
+    "username": "Mc-bot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DomiNetpro1.aternos.me",
+    "ip": "DomiNetpro.aternos.me",
     "port": 20617,
     "version": "",
     "try-creative": false
